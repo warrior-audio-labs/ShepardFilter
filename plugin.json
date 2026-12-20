@@ -1,0 +1,26 @@
+{
+  "slug": "ShepardFilter",
+  "name": "Shepard Filter",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/ShepardFilter",
+  "manualUrl": "https://github.com/warrior-audio-labs/ShepardFilter",
+  "sourceUrl": "https://github.com/warrior-audio-labs/ShepardFilter",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "ShepardFilter",
+      "name": "Shepard Filter",
+      "description": "Accessible Shepard-tone filter with DJ Shepard and Normal Shepard modes.",
+      "tags": [
+        "Filter",
+        "Effect"
+      ]
+    }
+  ]
+}
